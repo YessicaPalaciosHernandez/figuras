@@ -33,6 +33,8 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista {
         val btnArea=findViewById<Button>(R.id.btnArea)
         val btnPerimetro=findViewById<Button>(R.id.btnPerimetro)
         val btnTipo=findViewById<Button>(R.id.btnTipo)
+        val btnRegresar = findViewById<Button>(R.id.btnRegresar)
+
         txvRes=findViewById<TextView>(R.id.txvRes)
 
         //inicializamos al presentador
@@ -63,6 +65,10 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista {
             val l2=txtl2.text.toString().toFloat()
             val l3=txtl3.text.toString().toFloat()
             presentador.tipo(l1,l2,l3)
+        }
+
+        btnRegresar.setOnClickListener {
+            finish()
         }
 
     }
